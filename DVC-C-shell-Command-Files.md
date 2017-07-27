@@ -41,15 +41,15 @@
 * Design Container Folder
   * 25_create_container.csh
   * 35_checkout_container.csh
-  * 50_clean_object.csh
-  * 58_update_object.csh
-  * 59_commit_object.csh
+  * 50_clean_container.csh
+  * 58_update_container.csh
+  * 59_commit_container.csh
   * x5_remove_container.csh
 
 * Check object in container
-  * 51_add_object.csh
-  * 52_copy_object.csh
-  * 53_link_object.csh
-  * 54_move_object.csh
-  * 55_remove_object.csh
+  * 51_add_object.csh <FILE>
+  * 52_copy_object.csh <SRC_FILE> <DEST_FILE>
+  * 53_link_object.csh <SRC_FILE> <LINK_NAME>
+  * 54_move_object.csh <ORIG_FILE> <NEW_FLE>
+  * 55_remove_object.csh <FILE>
 
