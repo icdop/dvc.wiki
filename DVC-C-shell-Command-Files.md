@@ -30,12 +30,12 @@
   * x4_remove_version.csh
 
 **3. Query Design Folder**  
-  * 41_query_phase.csh    <DESIGN_PROJT>
-  * 42_query_block.csh    <DESIGN_PHASE>
-  * 43_query_stage.csh    <DESIGN_BLOCK>
-  * 44_query_version.csh  <DESIGN_STAGE>
-  * 45_query_container.csh <DESIGN_VERSN>
-  * 46_query_object.csh    <CONTAINER>
+  * 41_list_phase.csh     <DESIGN_PROJT>
+  * 42_list_block.csh     <DESIGN_PHASE>
+  * 43_list_stage.csh     <DESIGN_BLOCK>
+  * 44_list_version.csh   <DESIGN_STAGE>
+  * 45_list_container.csh <DESIGN_VERSN>
+  * 46_list_object.csh    <CONTAINER>
 
 **4. Design Object Container Handling**
 * Design Container Folder
