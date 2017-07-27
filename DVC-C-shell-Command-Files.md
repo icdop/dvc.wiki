@@ -9,7 +9,7 @@
   * 12_get_version.csh
   * 13_get_container.csh
 
-**2. Handle Design Project Directory **
+**2. Handle Design Project Directory**
 * Create design directory in central DB
   * 20_create_project.csh
   * 21_create_phase.csh
