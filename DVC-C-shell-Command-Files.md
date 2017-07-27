@@ -41,7 +41,7 @@
 * Design Container Folder
   * 25_create_container.csh
   * 35_checkout_container.csh
-  * 50_clean_container.csh
+  * 50_empty_container.csh
   * 58_update_container.csh
   * 59_commit_container.csh
   * x5_remove_container.csh
