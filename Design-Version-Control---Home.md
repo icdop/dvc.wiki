@@ -1,6 +1,5 @@
 # Design Version Control
 
-
 URL: https://github.com/VirtaulChip/dvc.git
 - This package is intended to manage the IC design data in a systematic directory structure.
 - Each project has one repository associated
@@ -18,4 +17,4 @@ URL: https://github.com/VirtaulChip/dvc.git
 *               + $DESIGN_PHASE/
 *                       + $DESIGN_BLOCK/
 *                               + $DESIGN_STAGE/
-*                                       + $DESIGN_VERSN/.dvc
+*                                       + $DESIGN_VERSN/
