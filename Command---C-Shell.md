@@ -1,8 +1,8 @@
 **1. Global Variables Handling**
 * set global variable value from input arguments
-  * 00_set_env.csh
-  * 01_set_svn.csh
-  * 02_set_version.csh
+  * 00_set_env.csh <variable> <value>
+  * 01_set_svn.csh <SVN_ROOT> <SVN_URL>
+  * 02_set_version.csh <DESIGN_VERSN> 
 * get global variable value from .dvc/env/ file
   * 10_get_env.csh
   * 11_get_svn.csh
