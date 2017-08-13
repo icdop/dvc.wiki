@@ -30,12 +30,12 @@
   * x4_remove_version.csh
 
 **3. Query Design Folder**  
-  * 41_list_phase.csh     <DESIGN_PROJT>
-  * 42_list_block.csh     <DESIGN_PHASE>
-  * 43_list_stage.csh     <DESIGN_BLOCK>
-  * 44_list_version.csh   <DESIGN_STAGE>
-  * 45_list_container.csh <DESIGN_VERSN>
-  * 46_list_object.csh    <CONTAINER>
+  * 40_list_project.csh   <DESIGN_PROJT>
+  * 41_list_phase.csh     <DESIGN_PHASE>
+  * 42_list_block.csh     <DESIGN_BLOCK>
+  * 43_list_stage.csh     <DESIGN_STAGE>
+  * 44_list_version.csh   <DESIGN_VERSN>
+  * 45_list_container.csh <CONTAINER>
 
 **4. Design Object Container Handling**
 * Design Container Folder
@@ -47,9 +47,9 @@
   * x5_remove_container.csh
 
 * Check object in container
-  * 51_add_object.csh <FILE>
+  * 51_add_object.csh <DESIGN_OBJECT>
   * 52_copy_object.csh <SRC_FILE> <DEST_FILE>
   * 53_link_object.csh <SRC_FILE> <LINK_NAME>
-  * 54_move_object.csh <ORIG_FILE> <NEW_FLE>
-  * 55_remove_object.csh <FILE>
+  * 54_rename_object.csh <ORIG_OBJ> <NEW_OBJ>
+  * 55_delete_object.csh <DESIGN_OBJECT>
 
