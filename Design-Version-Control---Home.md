@@ -1,10 +1,10 @@
 # Design Version Control
 
-URL: https://github.com/VirtaulChip/dvc.git
+URL: https://github.com/VirtualChip/dvc.git
 - This package is intended to manage the IC design data in a systematic directory structure.
-- The underneath version control mechanism is SVN server
+- The underneath version control enginer is SVN server
   * SVN_ROOT : svn server repository root<br>
-  * SVN_URL : svn access mode<br>
+  * SVN_URL  : svn access mode<br>
      * file local mode - file:://$SVN_ROOT/
      * svn  server mode - svn://localserver:port/$SVN_ROOT
      * http server mode - http://localserver:port/$SVN_ROOT
