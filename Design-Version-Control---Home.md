@@ -2,23 +2,31 @@
 
 URL: https://github.com/VirtaulChip/dvc.git
 - This package is intended to manage the IC design data in a systematic directory structure.
-- Each project has one repository associated
+- The underneath version control mechanism is SVN server
+  * SVN_ROOT : svn server repository root<br>
+  * SVN_URL : svn access mode<br>
+     * file local mode - file:://$SVN_ROOT/
+     * svn  server mode - svn://localserver:port/$SVN_ROOT
+     * http server mode - http://localserver:port/$SVN_ROOT
+- Each project has it own repository associated:
+  * DESIGN_PROJT : <br>
+      Ex. testcase, S10A, ...
 - There are 4 levels of directories underneath:
-  * design phase : 
-      Ex. trial , stable, final
-  * design block : 
-      Ex. chip, block
-  * design stage : 
+  * Phase : <br>
+      Ex. trial , stable, final, tapeout
+  * Block : <br>
+      Ex. chip, cpu, gpu, ddr, sub1, ...
+  * Stage : <br>
       Ex. 000-INIT_DATA, 100-CIRCUIT, 200-SIMULATION, 300-SYNTHESIS, 400-APR, 500-SIGNOFF
-  * design version : 
-      Ex. 2017_0610-xxxx, 2017_0702-xxxx
+  * Version : <br>
+      Ex. 2017_0610-xxxx, 2017_0702-xxxx, ...
 
 ***
 **Project Design Database Directory Structure<br>**
 ***
-*  $SVN_ROOT/ (SVN Database Root Path)
-*       + $DESIGN_PROJT/conf (Project Repository Root)
-*               + $DESIGN_PHASE/
-*                       + $DESIGN_BLOCK/
-*                               + $DESIGN_STAGE/
-*                                       + $DESIGN_VERSN/
+*  $SVN_ROOT/ (SVN Database Root Path) <BR>
+       * $DESIGN_PROJT/conf (Project Repository Root) <BR>
+       * $DESIGN_PHASE/<BR>
+       * $DESIGN_BLOCK/<BR>
+       * $DESIGN_STAGE/<BR>
+       * $DESIGN_VERSN/<BR>
