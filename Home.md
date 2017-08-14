@@ -6,8 +6,8 @@ URL: https://github.com/VirtualChip/dvc.git
   * SVN_ROOT : svn server repository root<br>
   * SVN_URL  : svn access mode<br>
      * file local mode - file:://$SVN_ROOT/
-     * svn  server mode - svn://localserver:port/$SVN_ROOT
-     * http server mode - http://localserver:port/$SVN_ROOT
+     * svn  server mode - svn://localserver/$SVN_ROOT
+     * http server mode - http://localserver/$SVN_ROOT
 - Each project has it own repository associated:
   * DESIGN_PROJT : <br>
       Ex. testcase, S10A, ...
