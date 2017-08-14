@@ -3,11 +3,13 @@
   * 00_set_env.csh <variable> <value>
   * 01_set_svn.csh <SVN_ROOT> <SVN_URL>
   * 02_set_version.csh <DESIGN_VERSN> 
+  * 05_get_container.csh
+
 * get global variable value from .dvc/env/ file
   * 10_get_env.csh
   * 11_get_svn.csh
   * 12_get_version.csh
-  * 13_get_container.csh
+  * 15_get_container.csh
 
 **2. Handle Design Project Directory**
 * Create design directory in central DB
@@ -41,7 +43,7 @@
 * Design Container Folder
   * 25_create_container.csh
   * 35_checkout_container.csh
-  * 50_empty_container.csh
+  * 50_clean_container.csh
   * 58_update_container.csh
   * 59_commit_container.csh
   * x5_remove_container.csh
