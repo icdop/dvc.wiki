@@ -6,18 +6,18 @@ URL: https://github.com/VirtualChip/dvc.git
   * SVN_ROOT : svn server repository root<br>
   * SVN_URL  : svn access mode<br>
      * file local mode - file:://$SVN_ROOT/
-     * svn  server mode - svn://localserver/$SVN_ROOT
-     * http server mode - http://localserver/$SVN_ROOT
+     * svn  server mode - svn://localserver/
+     * http server mode - http://localserver/project/
 - Each project has it own repository associated:
   * DESIGN_PROJT : <br>
-      Ex. testcase, S10A, ...
+      Ex. testcase , ...
 - There are 4 levels of directories underneath:
   * Phase : <br>
       Ex. trial , stable, final, tapeout
   * Block : <br>
       Ex. chip, cpu, gpu, ddr, sub1, ...
   * Stage : <br>
-      Ex. 000-INIT_DATA, 100-CIRCUIT, 200-SIMULATION, 300-SYNTHESIS, 400-APR, 500-SIGNOFF
+      Ex. 000-DATA, 100-CIRCUIT, 200-LOGIC, 300-DFT, 400-APR, 500-SIGNOFF
   * Version : <br>
       Ex. 2017_0610-xxxx, 2017_0702-xxxx, ...
 
